@@ -1,0 +1,2 @@
+INSERT INTO feeds (title, data, agency_id) VALUES
+('Creative Elements', '{"headline":"Lorem ipsum dolor sit amet","subline":"At vero eos et accusam et justo duo dolores et ea rebum","cta":"Click here","color_btn":"#ff0000","color_txt_btn":"#ffffff","color_txt_headline":"#ffffff","color_txt_subline":"#f2f2f2"}' , (SELECT id FROM agencies WHERE domain = 'pixelpulse'));
